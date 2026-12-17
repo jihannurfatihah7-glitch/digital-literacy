@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital English Learn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Digital<span>English</span> Learn.</div>
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  <nav id="navigation">
+    <a href="#home">Home</a>
+    <a href="#reading">Reading Corner</a>
+    <a href="#listening">Listening Lab</a>
+    <a href="#progress">My Progress</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="tag">YOUR ENGLISH LEARNING SPACE</p>
+    <h1>Learn English.<br><span>Grow Your Skills.</span></h1>
+    <p>Improve your English skills through reading
+    and listening activities. Learn at your own pace!</p>
+    <div class="identity">
+      <input id="studentName" placeholder="Enter your name">
+      <input id="studentClass" placeholder="Enter your class">
+      <button onclick="saveIdentity()">Start Learning →</button>
+    </div>
+    <p id="welcome"></p>
+  </div>
+</section>
+
+<section class="section" id="reading">
+  <p class="tag">IMPROVE YOUR READING</p>
+  <h2>Reading Corner</h2>
+  <p>Explore different texts and improve your reading comprehension.</p>
+  <div class="cards" id="readingCards"></div>
+</section>
+
+<section class="section listening" id="listening">
+  <p class="tag">TRAIN YOUR EARS</p>
+  <h2>Listening Lab</h2>
+  <p>Practice listening with different levels of difficulty.</p>
+  <div class="cards" id="listeningCards"></div>
+</section>
+
+<section class="section progress" id="progress">
+  <p class="tag">YOUR LEARNING JOURNEY</p>
+  <h2>My Progress</h2>
+  <div class="stats">
+    <div class="stat">
+      <h3 id="attempts">0</h3>
+      <p>Total Attempts</p>
+    </div>
+    <div class="stat">
+      <h3 id="highest">0</h3>
+      <p>Highest Score</p>
+    </div>
+    <div class="stat">
+      <h3 id="lowest">0</h3>
+      <p>Lowest Score</p>
+    </div>
+  </div>
+  <div id="history"></div>
+</section>
+
+<div class="quiz-modal" id="quizModal">
+  <div class="quiz-box">
+    <button class="close" onclick="closeQuiz()">✕</button>
+    <p class="tag" id="quizLevel"></p>
+    <h2 id="quizTitle"></h2>
+    <div id="quizContent"></div>
+    <button class="main-btn" id="nextBtn" onclick="nextQuestion()">Next →</button>
+  </div>
+</div>
+
+<footer>
+  <h3>Digital English Learn.</h3>
+  <p>Learn today, improve tomorrow.</p>
+  <p>© 2026 Digital English Learn</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
